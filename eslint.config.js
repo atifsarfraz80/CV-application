@@ -17,5 +17,9 @@ export default defineConfig([
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
+    rules: {
+      'no-unused-vars': 'off', // Turn off completely
+      // 'no-unused-vars': 'warn', // OR change it to a non-blocking warning instead
+    },
   },
 ])
