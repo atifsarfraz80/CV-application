@@ -1,0 +1,124 @@
+.cv-preview-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  gap: 1rem;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.cv-preview-toolbar {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-close-preview {
+  background: #1e293b;
+  color: var(--text-muted);
+  border: 1px solid #334155;
+  box-shadow: none;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+}
+
+.btn-close-preview:hover {
+  color: var(--text-main);
+  background: #334155;
+}
+
+/* Formatted Resume Page */
+.cv-sheet {
+  background: #ffffff;
+  color: #1e293b;
+  width: 100%;
+  min-height: 1000px;
+  padding: 3.5rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cv-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: left;
+}
+
+.cv-header h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  background: none;
+  -webkit-text-fill-color: initial;
+  text-align: left;
+  margin: 0;
+}
+
+.cv-contact-info {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+.cv-divider {
+  border: 0;
+  height: 2px;
+  background: #e2e8f0;
+}
+
+.cv-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cv-section h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #4f46e5;
+  border-bottom: 2px solid #e0e7ff;
+  padding-bottom: 0.4rem;
+}
+
+.cv-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.cv-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cv-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.cv-item-header h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.cv-dates {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.cv-subheading {
+  font-size: 0.95rem;
+  color: #475569;
+}

@@ -1,7 +1,7 @@
 import React from "react";
 import { useLottie } from "lottie-react";
 import resumeAnimationData from "./assets/Resume.json";
-import "./App.css";
+import "./styles/App.css";
 
 export default function ResumeAnimation() {
   const options = {
@@ -12,5 +12,5 @@ export default function ResumeAnimation() {
 
   const { View } = useLottie(options);
 
-  return <div className="animation-wrapper">{View}</div>; 
+  return <div className="animation-wrapper">{View}</div>;
 }
